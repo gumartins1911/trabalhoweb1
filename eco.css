@@ -1,0 +1,112 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+nav.ancoras{
+    width: 100%;
+    display: flex;
+    justify-content: space-between 150px;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 30px;
+    background:green;
+    position: fixed;
+    top: 0;
+    left: 0; 
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+nav.ancoras a{
+    text-decoration: none;
+    color: #ffffff; 
+    font-weight: bold;
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+h1{
+    color: #ffffff; 
+    font-weight: bold; 
+    font-family:'Times New Roman', Times, serif;
+}
+
+nav.ancoras a:hover{
+    color: #ffffff;
+}
+
+nav.ancoras img{
+    width: 60px;
+    border-radius: 4px;
+}
+
+#titulo-eco{
+    margin-top: 120px; 
+    margin-left: 30px;
+    font-size: 42px;
+    font-weight: bold;
+    color: #FF9933;
+}
+
+main{
+    width: 90%;
+    margin: auto;
+    margin-top: 150px;
+}
+
+.centro{
+    display: block;
+    margin: 40px auto;
+    width: 60%;
+    max-width: 650px;
+    border-radius: 20px;
+}
+
+ol, ul{
+    background: #ee8e2e;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 40px auto;      
+    width: 80%;             
+    border-left: none;      
+}
+
+li{
+    margin-bottom: 15px;
+}
+
+.fonte, div{
+    background: #FFF;
+    padding: 25px;
+    margin: 40px auto;     
+    width: 80%;
+    border-radius: 20px;
+    border-left: none;     
+ 
+}
+
+strong{
+    color: rgb(0, 0, 0); 
+    font-family:'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+body > li{
+    list-style: none;
+    margin: 30px;
+    text-align: center;
+}
+
+body > li a{
+    color: #FF9933;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+body > li a:hover{
+    color: green;
+}

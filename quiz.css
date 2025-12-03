@@ -1,0 +1,123 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #000;
+}
+
+header{
+    width: 100%;
+    background: green; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+header h1{
+    margin: 0;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#header a:hover{
+    color: #FF9933; 
+}
+
+main{
+    margin-top: 140px; 
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form{
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    background: #FF9933; 
+    padding: 30px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+legend{
+    font-size: 26px;
+    color: #000080; 
+    font-weight: bold;
+    padding-bottom: 20px;
+    display: block;
+    text-align: center;
+}
+
+form div{
+    margin-bottom: 20px;
+}
+
+label{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+select{
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 2px solid green; 
+    background: white;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    background: green;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+button:hover{
+    background: #0e6e06;
+}
+
+h2{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 30px;
+    color: #000080;
+    font-weight: bold;
+}
+
+ol{
+    background: #ffffff;
+    width: 60%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 3px solid #FF9933; 
+    font-size: 20px;
+}
+
+ol li{
+    margin: 10px 0;
+    font-weight: bold;
+    color: #138808; 
+}

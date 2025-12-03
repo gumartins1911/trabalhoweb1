@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", sans-serif;
+    background: #FFF; 
+    color: #333;
+}
+
+.cabeçalho {
+    background: green;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 6rem;
+}
+
+li:hover{
+    transform: scale(1.1);
+    font-weight: 700;
+    transition: .4s;
+}
+
+.cabeçalho h1 {
+    font-size: 1.7rem;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: #FFF;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    width: 60%;
+    height: auto;
+    max-width: 700px;
+    border-radius: 6px;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 1.9rem;
+    color: #d87400;
+    margin-bottom: 20px;
+}
+
+div > p, .Tópicos, .modo, .informacoes {
+    background: #FFF;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: 1px solid #d9d9d9;
+}
+
+.Tópicos h2, .modo h2, .informacoes h2 {
+    margin-bottom: 10px;
+    color: #d87400;
+    font-size: 1.3rem;
+}
+
+.Tópicos ul {
+    padding-left: 20px;
+}
+
+.Tópicos a {
+    color: #0b6623;
+    text-decoration: none;
+}
+
+.Tópicos a:hover {
+    text-decoration: underline;
+}
+
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    text-align: left;
+    width: 30%;
+}
+
+button {
+    background: #0b6623;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    margin: 25px auto 40px auto;
+    display: block;
+}
+
+button a {
+    color: #FFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #094f1c;
+    cursor: pointer;
+}
